@@ -2,7 +2,9 @@
 
 A claims-desk assistant for the fictional LaneSure General Insurance. This repository contains the FastAPI starter service, synthetic claims data and reference documents, hackathon scenarios, and project documentation.
 
-**Live app:** [Open LaneSure Claims Desk](https://lanesure-claims-desk-3g7ixyrr2-ssengupta731-1335s-projects.vercel.app/)
+**Live app:** [Open LaneSure Claims Desk app V1.0](https://lanesure-claims-desk-3g7ixyrr2-ssengupta731-1335s-projects.vercel.app/)
+
+**Presentation:** [Open LaneSure pitchdeck](https://docs.google.com/presentation/d/1sqUSEjVBj9qtOkx2-Yv6ia0agf0eTFvz/edit?usp=sharing&ouid=104188540241144243127&rtpof=true&sd=true))
 
 ## Repository map
 
